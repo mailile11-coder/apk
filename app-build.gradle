@@ -4,7 +4,7 @@ android {
     compileSdk 34
     defaultConfig {
         applicationId "com.example.simplelauncher"
-        minSdk 23
+        minSdk 21
         targetSdk 23
         versionCode 1
         versionName "1.0"
